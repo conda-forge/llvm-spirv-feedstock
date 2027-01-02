@@ -50,7 +50,7 @@ outputs:
         - {{ compiler('cxx') }}
         - cmake
         - make
-        - pkg-config
+        - pkgconf
       host:
         - llvmdev  {{ abi_version }}.*
         - llvm  {{ abi_version }}.*
@@ -89,7 +89,7 @@ outputs:
         - {{ compiler('cxx') }}
         - cmake
         - make
-        - pkg-config
+        - pkgconf
       host:
         - llvmdev  {{ abi_version }}.*
         - llvm  {{ abi_version }}.*
@@ -123,7 +123,7 @@ outputs:
         - {{ compiler('cxx') }}
         - cmake
         - make
-        - pkg-config
+        - pkgconf
       host:
         - llvmdev  {{ abi_version }}.*
         - llvm  {{ abi_version }}.*
@@ -157,7 +157,7 @@ outputs:
         - {{ compiler('cxx') }}
         - cmake
         - make
-        - pkg-config
+        - pkgconf
       host:
         - llvmdev  {{ abi_version }}.*
         - llvm  {{ abi_version }}.*
