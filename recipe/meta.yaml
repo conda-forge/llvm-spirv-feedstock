@@ -25,7 +25,7 @@ requirements:
     - cmake
     - ninja  # [win]
     - make   # [not win]
-    - pkg-config
+    - pkgconf
   host:
     - llvmdev  {{ abi_version }}.*
     - llvm  {{ abi_version }}.*
